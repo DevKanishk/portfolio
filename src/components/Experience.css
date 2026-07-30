@@ -1,0 +1,104 @@
+.experience-list {
+  display: grid;
+  gap: 25px;
+}
+
+.experience-card {
+  display: grid;
+  grid-template-columns: 110px 1fr;
+  gap: 30px;
+  padding: 38px;
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  background: var(--surface);
+  box-shadow: var(--shadow-sm);
+}
+
+.experience-logo {
+  display: grid;
+  width: 92px;
+  height: 92px;
+  place-items: center;
+  border-radius: 50%;
+  background: linear-gradient(145deg, var(--primary), var(--primary-strong));
+  color: white;
+  font-size: 1.22rem;
+  font-weight: 800;
+  box-shadow: 0 16px 32px color-mix(in srgb, var(--primary) 24%, transparent);
+}
+
+.experience-head {
+  display: flex;
+  justify-content: space-between;
+  gap: 25px;
+}
+
+.experience-head h3 {
+  margin: 0;
+  font-size: 1.55rem;
+}
+
+.experience-company {
+  margin: 7px 0 0;
+  color: var(--primary);
+  font-weight: 700;
+}
+
+.experience-meta {
+  display: grid;
+  align-content: start;
+  justify-items: end;
+  gap: 7px;
+  color: var(--muted);
+  font-size: 0.82rem;
+  white-space: nowrap;
+}
+
+.experience-description {
+  margin: 22px 0 0;
+  color: var(--text-soft);
+  line-height: 1.8;
+}
+
+.experience-highlights {
+  display: grid;
+  gap: 12px;
+  margin: 22px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.experience-highlights li {
+  position: relative;
+  padding-left: 24px;
+  color: var(--text-soft);
+  line-height: 1.65;
+}
+
+.experience-highlights li::before {
+  content: '▹';
+  position: absolute;
+  left: 0;
+  color: var(--primary);
+  font-weight: 800;
+}
+
+@media (max-width: 720px) {
+  .experience-card {
+    grid-template-columns: 1fr;
+    padding: 28px;
+  }
+
+  .experience-logo {
+    width: 76px;
+    height: 76px;
+  }
+
+  .experience-head {
+    display: grid;
+  }
+
+  .experience-meta {
+    justify-items: start;
+  }
+}
