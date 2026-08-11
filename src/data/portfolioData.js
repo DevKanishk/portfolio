@@ -64,11 +64,17 @@ export const experiences = [
       'Building and maintaining C#/.NET backend services and a React Native mobile app for STW Bot, a WhatsApp campaign automation platform.',
     highlights: [
       'Resolved scheduling and message-status issues through corrected message-lookup logic, UTC conversion, Hangfire job creation, and query/SQL index optimization, raising campaign message delivery success rate from ~4% to 96%.',
+
+      'Architected a Spring Boot microservice migration path for STW Bot\'s messaging layer, designing JPA-backed Message and OutboxEvent entities, a transactional outbox pattern for at-least-once event delivery, and a RabbitMQ-based publisher to decouple downstream services from the messaging database.',
+
       'Upgraded Meta Graph API to the latest stable version and migrated URL identifiers from integer IDs to GUIDs, improving platform security and maintainability.',
+
       'Developed a React Native mobile application (STW Bot Mobile) with 15+ screens covering dashboard, inbox, contacts, campaigns, form builder, segments, and marketing lists, including API integration and authentication.',
+
       'Fixed WhatsApp Flow and message status issues by correcting C# message-lookup logic and improving structured error logging, increasing reliability of automation workflows.',
     ],
   },
+  
   {
     company: 'Exotel Techcom Pvt. Ltd.',
     role: 'Tech Support Intern',
